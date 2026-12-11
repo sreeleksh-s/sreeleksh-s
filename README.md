@@ -13,9 +13,9 @@ Hey, I’m Sreelekshmi S - driven by curiosity and passionate about programming,
 
 🛠️ Tech Stack & Skills
 
-- Languages: C, C++
-- Core Interests: Artificial Intelligence                & Machine Learning
-- Currently Learning: Python, R, Data Structures & AI/ML concepts
+- Languages: C, C++,Python,R
+- Core Interests: Artificial Intelligence & Machine Learning
+- Currently Learning:AI/ML concepts
 
 🎯 Goals
 
